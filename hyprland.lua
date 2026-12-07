@@ -94,3 +94,10 @@ hl.config({
 		disable_splash_rendering = true,
 	},
 })
+
+-- DMS Include Configs
+require("dms.binds")
+require("dms.binds-user")
+require("dms.animations")
+require("dms.layout")
+require("dms.windowrules")

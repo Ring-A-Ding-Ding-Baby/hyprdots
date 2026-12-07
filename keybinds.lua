@@ -1,15 +1,3 @@
--- -- source = ~/.config/stylix/palette.conf
---
--- $bemenu-colors = --nb "$base02H" --nf "$base07H" \
---                  --ab "$base04H" --af "$base07H" \
---                  --fb "$base00H" --ff "$base07H" \
---                  --hb "$base07H" --hf "$base00H" \
---                  --sb "$base08H" --sf "$base07H" \
---                  --cb "$base05H" --cf "$base00H" \
---                  --tb "$base01H" --tf "$base06H" \
---                  --fbb "$base07H" --fbf "$base00H" \
---                  --scb "$base00H" --scf "$base03H"
-local bemenu_run = [[  bemenu-run -p $(whoami) --auto-select --single-instance -Cin --fn "FiraCode Nerd Font 15" ]]
 local exec = hl.dsp.exec_cmd
 local submap = hl.dsp.submap
 local window = hl.dsp.window
@@ -45,11 +33,8 @@ bind("SUPER + SHIFT + M", layout("swapwithmaster"))
 bind("XF86AudioMicMute", exec("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"))
 bind("XF86AudioMute", exec("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"))
 bind("SUPER + F", window.fullscreen({ mode = "fullscreen" }))
-bind("SUPER + ESCAPE", exec("hyprlock"))
-bind("SUPER + DELETE", exec("wlogout"))
 bind("SUPER + Q", window.close())
 bind("SUPER + RETURN", exec("wezterm"))
-bind("SUPER + SEMICOLON", exec(bemenu_run))
 
 bind("SUPER + E", workspace.toggle_special("file_manager"))
 bind("SUPER + B", workspace.toggle_special("bluetooth"))
