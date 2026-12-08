@@ -8,6 +8,7 @@ hl.workspace_rule({ workspace = "special:messenger", on_created_empty = "Telegra
 hl.window_rule({ match = { initial_class = "org.qutebrowser.qutebrowser" }, workspace = 2 })
 hl.window_rule({ match = { initial_class = "steam" }, workspace = 5 })
 hl.window_rule({ match = { initial_class = "discord" }, workspace = "special:messenger" })
+hl.window_rule({ match = { float = true }, xray = true })
 
 hl.on("window.open", function(w)
 	if w ~= nil and w.class == "discord" then
