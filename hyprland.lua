@@ -48,6 +48,10 @@ hl.config({
 		active_opacity = 1.0,
 		inactive_opacity = 0.65,
 		rounding = 0,
+		blur = {
+			new_optimizations = true,
+			xray = true,
+		},
 	},
 
 	general = {
