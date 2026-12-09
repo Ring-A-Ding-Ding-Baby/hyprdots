@@ -1,0 +1,1 @@
+/nix/store/gwiw025dj90gragn4yl1av1fwr67p8ls-home-manager-files/.config/hypr/dms/binds.lua
