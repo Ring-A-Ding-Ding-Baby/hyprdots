@@ -15,7 +15,14 @@ hl.config({
 	decoration = {
 		rounding = 0,
 		blur = {
-			size = 10,
+			size = 4,
+			passes = 2,
+		},
+	},
+	group = {
+		groupbar = {
+			blur = true,
+			disable_when_only = true,
 		},
 	},
 })

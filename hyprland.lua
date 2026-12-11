@@ -1,9 +1,5 @@
 require("keybinds")
 require("rules")
-local paletteLoc = (os.getenv("XDG_CONFIG_HOME") .. "/stylix/palette.lua")
-local palette = dofile(paletteLoc)
--- require("window_rules")
--- require("workspaces")
 
 hl.env("JBR_FORCE_WAYLAND", "1")
 hl.env("_JAVA_AWT_WM_NONREPARENTING", "1")
@@ -41,10 +37,6 @@ hl.config({
 	},
 
 	decoration = {
-		shadow = {
-			-- color=$base00
-			color = "rgba(0, 0, 0, 0)",
-		},
 		active_opacity = 1.0,
 		inactive_opacity = 0.65,
 		rounding = 0,
@@ -56,8 +48,6 @@ hl.config({
 
 	general = {
 		border_size = 0,
-		-- col.active_border=$base0D
-		-- col.inactive_border=$base03
 		gaps_in = 0,
 		gaps_out = 0,
 		layout = "master",
@@ -65,18 +55,10 @@ hl.config({
 
 	group = {
 		groupbar = {
-			-- col.active=$base0D
-			col = {
-				active = palette.base08,
-				inactive = palette.base0B,
-			},
 			gaps_in = 5,
 			gaps_out = 0,
 			render_titles = false,
 		},
-		-- col.border_active=$base0D
-		-- col.border_inactive=$base03
-		-- col.border_locked_active=$base0C
 	},
 
 	input = {
@@ -91,7 +73,6 @@ hl.config({
 	},
 
 	misc = {
-		-- background_color=$base00,
 		force_default_wallpaper = -1,
 		disable_hyprland_logo = true,
 		allow_session_lock_restore = true,
